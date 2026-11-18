@@ -1,0 +1,9 @@
+Pasaport MRZ okuma için yerel olarak barındırılan yazı tanıma (OCR) dosyaları.
+İnternetten (CDN) yüklenmez; pasaport görüntüsü tarayıcıdan dışarı çıkmaz.
+
+tesseract.js        7.0.0  (Apache-2.0)  https://github.com/naptha/tesseract.js
+tesseract.js-core   7.0.0  (Apache-2.0)  https://github.com/naptha/tesseract.js-core
+  core/  : yalnızca LSTM motoru; tarayıcı yeteneğine göre biri seçilir (normal / SIMD / relaxed SIMD)
+eng.traineddata     4.0.0_best_int (Apache-2.0, tesseract-ocr/tessdata) — @tesseract.js-data/eng 1.0.0
+
+Güncellemek için: npm view tesseract.js version → aynı dosyaları yeni sürümden kopyalayın.

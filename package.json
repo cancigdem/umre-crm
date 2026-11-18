@@ -1,0 +1,21 @@
+{
+  "name": "umre-crm",
+  "version": "0.1.0",
+  "description": "Umre CRM ve Operasyon Yönetim Sistemi — merkezi yolcu, odalama, uçuş, finans, CRM ve operasyon",
+  "private": true,
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node --no-warnings --env-file-if-exists=.env server.js",
+    "gelistir": "node --no-warnings --env-file-if-exists=.env --watch server.js",
+    "test": "node --no-warnings --test test/*.test.js",
+    "kullanici": "node --no-warnings --env-file-if-exists=.env scripts/kullanici.js",
+    "yedek-al": "node --no-warnings --env-file-if-exists=.env scripts/yedek-al.js",
+    "geri-yukle": "node --no-warnings --env-file-if-exists=.env scripts/geri-yukle.js",
+    "anahtar-uret": "node --no-warnings scripts/anahtar-uret.js",
+    "sifirla": "node --no-warnings --env-file-if-exists=.env scripts/sifirla.js"
+  },
+  "engines": {
+    "node": ">=22.16"
+  }
+}

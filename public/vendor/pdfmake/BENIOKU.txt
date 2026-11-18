@@ -1,0 +1,6 @@
+Excel dışındaki liste çıktıları (PDF) için yerel olarak barındırılan pdfmake.
+İnternetten (CDN) yüklenmez; PDF tarayıcıda üretilir, sunucuya gönderilmez.
+
+pdfmake 0.2.23 (MIT) — https://github.com/bpampuch/pdfmake
+  0.2 serisinin son sürümü (Ocak 2026). Daha yeni 0.3.x sürümleri yayımlandıkları dönemde çok yeni olduğu için seçilmedi.
+vfs_fonts.js: Roboto yazı tipi (Apache-2.0) — Türkçe karakterleri (ş, ğ, ı, İ, ö, ü, ç) içerir.
